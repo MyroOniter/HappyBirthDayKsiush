@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Secret Page</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    text-align:center;
+    color:white;
+    background:url("background.jpg") center/cover no-repeat fixed;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.65);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+/* поле пароля */
+#login{
+    background:rgba(0,0,0,0.8);
+    padding:30px;
+    border-radius:15px;
+}
+
+input{
+    padding:10px;
+    font-size:18px;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    margin-left:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* скрытый контент */
+#content{
+    display:none;
+    animation:fade 1.5s;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+.gifs img{
+    width:200px;
+    margin:10px;
+    border-radius:12px;
+}
+
+.text{
+    margin-top:30px;
+    font-size:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<!-- пароль --> "Тот первый пароль,только цифры местами поменялись"
+<div id="login">
+<h2>Введите пароль</h2>
+<input type="password" id="pass">
+<button onclick="check()">Войти</button>
+</div>
+
+<!-- скрытый контент -->
+<div id="content">
+<div class="gifs">
+<img src="gif1.gif">
+<img src="gif2.gif">
+<img src="gif3.gif">
+<img src="gif4.gif">
+</div>
+
+<div class="text">
+Ксения
+</div> Мой самый родной человек,
+
+Когда я пишу эти строки, всё ещё чувствую тепло твоих рук в том белоснежнои отеле, где мы наконец-то оказались рядом после целого года и горы текста. Это было как вдох после долгого погружения под воду.
+
+Спасибо тебе.  
+Спасибо, что приехала. Спасибо, что не сдалась. Спасибо, что всё ещё веришь в нас, даже когда я сам в себя не верил.
+
+Прости меня, пожалуйста, за все те моменты, когда я позволял ревности говорить громче, чем любви. За резкие слова, за молчание, за то, что иногда делал из мухи слона и превращал наши разговоры в поле боя. Я понимаю теперь, насколько это было несправедливо.
+
+И я знаю, что не один был неправ. Мы оба иногда теряли голову, оба накручивали себя, оба говорили лишнее. Но главное — мы оба всё ещё здесь. И это важнее всех ссор.
+
+Я скучаю по тебе каждую минуту. И уже считаю месяцы (а иногда и дни) до нашей следующей встречи. Хочу, чтобы вторая поездка была спокойнее, теплее, счастливее. Чтобы мы могли просто быть вместе, без комков в горле и без доказательств, кто кого больше любит.
+
+Ты — моё самое дорогое и самое трудное счастье.  
+И я не хочу его терять. Никогда.
+
+Береги себя, пожалуйста.  
+Считаю время дни до тебя.
+
+Твой Никита  
+(навеки твой, если позволишь) ❤️
+</div>
+
+</div>
+
+<script>
+function check(){
+    let password = document.getElementById("pass").value;
+
+    if(password === "96"){
+        document.getElementById("login").style.display="none";
+        document.getElementById("content").style.display="block";
+    } else {
+        alert("Неверный пароль");
+    }
+}
+</script>
+
+</body>
+</html>
